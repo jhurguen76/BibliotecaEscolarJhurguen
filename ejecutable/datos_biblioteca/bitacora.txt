@@ -1,0 +1,1 @@
+[2026-12-10 18:24:11] Conexión establecida con MySQL (db_biblioteca_escolar). Registros cargados: 12 libros, 6 socios, 5 préstamos.
